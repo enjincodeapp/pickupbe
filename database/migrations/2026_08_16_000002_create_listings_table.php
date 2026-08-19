@@ -24,6 +24,9 @@ return new class extends Migration
             $table->timestamps();
 
             $table->index(['latitude', 'longitude']);
+
+            // Add an address column for the listing's location
+            $table->string('address')->nullable();
         });
     }
 
